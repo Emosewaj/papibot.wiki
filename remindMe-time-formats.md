@@ -16,3 +16,5 @@
 * Attempt to parse your input with [Date.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse) as a fallback, if no other format could be found
 
 **All parsed times will be according to CE(S)T! It's recommended you use relative times instead!**
+
+**Spaces are not supported when using the command in short form!**
